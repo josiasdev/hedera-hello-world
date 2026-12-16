@@ -1,8 +1,14 @@
-# Hello Hedera (HSCS / EVM) — Smart Contract Starter
+# Hello Hedera (HSCS / EVM) Smart Contract Starter
 
 Minimal "Hello World" smart contract deployed on **Hedera Testnet** using the Hedera Smart Contract Service (HSCS) via EVM/JSON-RPC.
 
-> Learning project by **Francisco Josias da Silva Batista** (Quixadá, Ceará, Brazil) — built as a first hands-on step in my Hedera journey, to ground my Developer Ambassador application in real usage.
+> Learning project by **Francisco Josias da Silva Batista** (Quixadá, Ceará, Brazil), built as a first hands-on step in my Hedera journey to ground my Developer Ambassador application in real usage.
+
+## Deployed contract (testnet)
+
+- Contract address: `0xb2eE0707808687bbE1A907be5927548Bf30D070C`
+- HashScan: https://hashscan.io/testnet/contract/0xb2eE0707808687bbE1A907be5927548Bf30D070C
+- Initial message: `Hello, Hedera! from Josias Batista (Quixadá, Brazil)`
 
 ## What this project does
 - `HelloHedera.sol`: a simple Solidity contract that stores a greeting message, exposes `getMessage()` / `setMessage()`, tracks `updateCount`, and emits `MessageUpdated`.
@@ -15,7 +21,7 @@ Minimal "Hello World" smart contract deployed on **Hedera Testnet** using the He
 
 ## Prerequisites
 - Node.js 18+ and npm
-- A Hedera **testnet** account with ECDSA key (get one at https://portal.hedera.com/)
+- A Hedera testnet account with ECDSA key (get one at https://portal.hedera.com/)
 - Testnet HBAR (free from the Hedera portal faucet)
 
 ## Setup
@@ -41,8 +47,8 @@ HelloHedera deployed to: 0x<contract_address>
 Initial message: Hello, Hedera! from Josias Batista (Quixadá, Brazil)
 ```
 
-## After deploy (verify / interact)
-- View the contract on HashScan (testnet): `https://hashscan.io/testnet/contract/<contract_address>`
+## Verify / interact
+- View the contract on HashScan (testnet): https://hashscan.io/testnet/contract/0xb2eE0707808687bbE1A907be5927548Bf30D070C
 - You can interact via Hardhat console or any EVM wallet/tool pointing to Hedera testnet (chainId 296).
 
 ## Why Hedera
